@@ -1,0 +1,31 @@
+# === Arquivos de banco de dados ===
+*.db
+
+# === Arquivos compilados do Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# === Ambientes virtuais ===
+venv/
+.env/
+.venv/
+
+# === Configurações locais e IDEs ===
+.vscode/
+.idea/
+*.swp
+
+# === Logs e temporários ===
+*.log
+*.tmp
+*.bak
+
+# === Arquivos de sistema ===
+.DS_Store
+Thumbs.db
+
+# === Backups ===
+*.old
+*.orig
