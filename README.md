@@ -35,7 +35,7 @@ O **FoodTrack** é um sistema desenvolvido em **Python (Tkinter + SQLite)** com 
 1. **Baixe ou clone o repositório:**
 
    ```bash
-   git clone https://github.com/pablohoney03/Python_FT.git
+   git clone https://github.com/pablohoney03/Python_FoodTRACK.git
    cd FoodTrack
    ```
 2. **Execute o script principal:**
